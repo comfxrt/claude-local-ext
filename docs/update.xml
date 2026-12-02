@@ -1,1 +1,6 @@
-placeholder: crx and update.xml will be published here by build-extension.mjs
+<?xml version="1.0" encoding="UTF-8"?>
+<gupdate xmlns="http://www.google.com/update2/response" protocol="2.0">
+  <app appid="gbokjodamochbjmefnidfkipilddbono">
+    <updatecheck codebase="https://comfxrt.github.io/claude-local-ext/claude-local-bridge.crx" version="1.0.0" prodversionmin="116" />
+  </app>
+</gupdate>
